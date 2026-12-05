@@ -1,12 +1,12 @@
 # **DocLens AI**
 
-##**Evidence Grounded Document Intelligence System**
+## **Evidence Grounded Document Intelligence System**
 
-##**Project Type:Retrieval Augmented Generation (RAG)**  
-## **Version:1.0  **
+## **Project Type: Retrieval Augmented Generation (RAG)**
+## **Version: 1.0**
 ## **Vision: Ask. Retrieve. Ground. Trust.**
-## **Architecture:Local-first, two-step RAG ** 
-## **Developed for:Educational **
+## **Architecture: Local-first, two-step RAG**
+## **Developed for: Educational**
 
 ## Overview
 
