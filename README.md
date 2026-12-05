@@ -2,7 +2,7 @@
 
 **Evidence Grounded Document Intelligence System:** Ask. Retrieve. Ground. Trust.
 
-| | |
+| Detail | Summary |
 |---|---|
 | **Project type** | Retrieval Augmented Generation (RAG) |
 | **Architecture** | Local-first, two-step RAG |
@@ -11,7 +11,7 @@
 
 ![DocLens AI showing an answer with its evidence sources](frontend/doclens-screenshot.png)
 
-▶️ **[Watch the demo video](frontend/DocLens%20AI.mp4)** (about 5 minutes)
+▶️ **[Demo video](frontend/DocLens%20AI.mp4)** (about 5 minutes, 16 MB: click **View raw** to download and watch)
 
 ## Overview
 
