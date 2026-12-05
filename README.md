@@ -182,8 +182,8 @@ Install:
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
-cd "DocLens AI"
+git clone https://github.com/innovativetechai3/DocLens-AIFH.git
+cd DocLens-AIFH
 ```
 
 ### 2. Create a Virtual Environment
